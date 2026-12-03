@@ -1,0 +1,30 @@
+{
+  "name": "jmd-node",
+  "version": "0.1.0",
+  "description": "JVM memory agent via jcmd — hotspots dashboard and CLI (Node.js)",
+  "type": "module",
+  "bin": {
+    "jmd": "./dist/cli.js"
+  },
+  "files": ["dist", "web"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@fastify/cors": "^10.0.2",
+    "@fastify/static": "^8.0.4",
+    "commander": "^12.1.0",
+    "fastify": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
